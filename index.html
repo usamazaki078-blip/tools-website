@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Tools – Free Converters, Calculators & Utilities</title>
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=YOUR-ADSENSE-ID"
+crossorigin="anonymous"></script>
+
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f6f6; }
+    header { background: #222; padding: 15px; color: #fff; text-align: center; }
+    .container { display: flex; gap: 20px; padding: 20px; }
+    .sidebar { width: 250px; }
+    .content { flex: 1; background: #fff; padding: 20px; border-radius: 8px; }
+    button { padding: 8px 15px; margin-top: 10px; cursor: pointer; }
+    textarea { width: 100%; height: 140px; padding: 10px; }
+    h2 { margin-top: 0; }
+    .tool-box { margin-bottom: 40px; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Free Online Tools</h1>
+
+    <ins class="adsbygoogle"
+    style="display:block; height:90px"
+    data-ad-client="YOUR-ADSENSE-ID"
+    data-ad-slot="1111111111"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</header>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h3>Advertisements</h3>
+
+        <ins class="adsbygoogle"
+        style="display:block; width:250px; height:250px"
+        data-ad-client="YOUR-ADSENSE-ID"
+        data-ad-slot="2222222222"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+
+    <div class="content">
+
+        <ins class="adsbygoogle"
+        style="display:block; height:90px"
+        data-ad-client="YOUR-ADSENSE-ID"
+        data-ad-slot="3333333333"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+        <h2>Useful Online Tools</h2>
+
+        <div class="tool-box">
+            <h3>Word Counter</h3>
+            <textarea id="wordInput"></textarea>
+            <button onclick="countWords()">Count Words</button>
+            <p><b>Words:</b> <span id="wordCount">0</span></p>
+        </div>
+
+        <div class="tool-box">
+            <h3>URL Encoder / Decoder</h3>
+            <textarea id="urlText"></textarea>
+            <button onclick="encodeURL()">Encode</button>
+            <button onclick="decodeURL()">Decode</button>
+        </div>
+
+        <div class="tool-box">
+            <h3>Simple Calculator</h3>
+            <input id="a" type="number" placeholder="Number A">
+            <input id="b" type="number" placeholder="Number B">
+            <button onclick="calc()">Add</button>
+            <p><b>Result:</b> <span id="calcResult">0</span></p>
+        </div>
+
+        <ins class="adsbygoogle"
+        style="display:block"
+        data-ad-client="YOUR-ADSENSE-ID"
+        data-ad-slot="4444444444"
+        data-ad-format="auto"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+    </div>
+</div>
+
+<script>
+function countWords() {
+    let text = document.getElementById("wordInput").value.trim();
+    let count = text ? text.split(/\s+/).length : 0;
+    document.getElementById("wordCount").innerText = count;
+}
+function encodeURL() {
+    let txt = document.getElementById("urlText").value;
+    document.getElementById("urlText").value = encodeURIComponent(txt);
+}
+function decodeURL() {
+    let txt = document.getElementById("urlText").value;
+    document.getElementById("urlText").value = decodeURIComponent(txt);
+}
+function calc() {
+    let a = parseFloat(document.getElementById("a").value) || 0;
+    let b = parseFloat(document.getElementById("b").value) || 0;
+    document.getElementById("calcResult").innerText = a + b;
+}
+</script>
+
+</body>
+</html>
